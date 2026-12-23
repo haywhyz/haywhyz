@@ -10,5 +10,5 @@ Connect me on  **[linkedin](https://www.linkedin.com/in/olayinka-idowu-7a92b3166
 
 
 
-![Olayinka's GitHub stats](https://github-readme-stats.vercel.app/api?username=haywhyz&show_icons=true&count_private=true) 
+
 
